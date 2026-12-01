@@ -6,6 +6,10 @@
 
 ### Removed
 
+- 网络文学资料迁出至 quanttide-profile-of-fiction / quanttide-intention-of-fiction：fiction/（人物设定、外貌描写、立绘）、product/requirement/novel-preference-library.md
+
+### Removed
+
 - `qtgame-war/` 分区（设计档案 index、core-mechanism、constraints、layering 共 4 篇）迁出为独立仓 `quanttide-profile-of-war-gaming`；README 分区说明同步
 
 ### Added
